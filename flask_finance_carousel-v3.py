@@ -1072,4 +1072,4 @@ def index():
 if __name__ == "__main__":
     init_db()
     ensure_symbols_file()
-    app.run(host="0.0.0.0", port=8086)
+    app.run(host="0.0.0.0", port=5001)
