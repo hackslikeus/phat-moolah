@@ -1,5 +1,5 @@
 # phat-moolah
-flask app widget to report high level financial market conditions, track stock performance and even predict a 7 day forecast using tensor flow.<br>
+flask app widget to report high level financial market conditions, track stock performance and even predict a 7 day forecast using tensorflow.<br>
 **## Disclaimer ##**
 This project is for educational purposes only. 
 It does NOT constitute financial advice. *
